@@ -1,4 +1,4 @@
-# 🧑‍💼 Employee Management System
+# 🧑‍💼 Profession Management System
 
 A simple and interactive web-based Employee Management application built using **HTML**, **CSS**, and **JavaScript**.  
 It allows users to **add**, **view**, and **delete** employee records dynamically — all in the browser without any backend.
